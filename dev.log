@@ -1,0 +1,20 @@
+npm notice run aminul_hoque_v1@0.1.0 npx
+npm notice run ^"next^" dev -p 3102
+▲ Next.js 16.5.1 (Turbopack)
+- Local:         http://localhost:3102
+- Network:       http://192.168.0.101:3102
+✓ Ready in 372ms
+✓ Running next.config.ts took 31ms
+- Cache Components enabled
+- Partial Prefetching enabled
+
+ GET / 200 in 419ms (next.js: 148ms, application-code: 271ms)
+ GET /about 200 in 62ms (next.js: 9ms, application-code: 53ms)
+ GET /vision 200 in 55ms (next.js: 9ms, application-code: 46ms)
+ GET /news 200 in 59ms (next.js: 8ms, application-code: 50ms)
+ GET /events 200 in 57ms (next.js: 9ms, application-code: 49ms)
+ GET /projects 200 in 75ms (next.js: 8ms, application-code: 68ms)
+ GET /gallery 200 in 54ms (next.js: 9ms, application-code: 45ms)
+ GET /contact 200 in 62ms (next.js: 9ms, application-code: 54ms)
+ GET /credits 200 in 46ms (next.js: 7ms, application-code: 39ms)
+ GET /about 200 in 34ms (next.js: 1.6ms, application-code: 33ms)
