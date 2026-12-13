@@ -32,10 +32,20 @@ export function Header() {
 
   return (
     <header
-      className={`sticky top-0 z-40 border-b transition-all ${
-        scrolled ? "border-brand-100 bg-white/95 shadow-sm backdrop-blur" : "border-transparent bg-white"
+      className={`sticky top-0 z-40 border-b transition-[border-color,box-shadow] ${
+        scrolled ? "border-brand-100 shadow-sm" : "border-transparent"
       }`}
     >
+      {/*
+        Background + blur live on their own layer. Putting backdrop-filter on <header> itself
+        makes it the containing block for the fixed mobile menu, collapsing the menu once scrolled.
+      */}
+      <div
+        aria-hidden
+        className={`pointer-events-none absolute inset-0 -z-10 transition-colors ${
+          scrolled ? "bg-white/95 backdrop-blur" : "bg-white"
+        }`}
+      />
       <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] min-[24rem]:gap-4 sm:px-6 lg:h-20 lg:px-8">
         <Link href="/" className="flex min-w-0 items-center gap-3" onClick={() => setOpen(false)}>
           {/* <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand-700 font-display text-lg font-bold text-gold-300">
