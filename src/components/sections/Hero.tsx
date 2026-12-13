@@ -36,6 +36,7 @@ export function Hero() {
             <div className="absolute -bottom-4 left-1/2 w-[88%] -translate-x-1/2 rounded-2xl bg-white px-4 py-3 text-center shadow-xl">
               <p className="text-sm font-bold text-brand-900 sm:text-base">মেয়র প্রার্থী</p>
               <p className="text-xs text-muted sm:text-sm">মাধবদী পৌরসভা, নরসিংদী</p>
+              <p className="text-xs text-muted sm:text-sm">আমীর, মাধবদী শহর, বাংলাদেশ জামায়াতে ইসলামী</p>
             </div>
           </div>
         </div>
