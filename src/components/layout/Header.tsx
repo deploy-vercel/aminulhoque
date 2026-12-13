@@ -44,6 +44,7 @@ export function Header() {
           <span className="min-w-0 leading-tight">
             <span className="block truncate font-display text-base font-bold text-brand-900 sm:text-lg">{site.name}</span>
             <span className="hidden truncate text-xs text-muted sm:block">মেয়র প্রার্থী, মাধবদী পৌরসভা</span>
+            <span className="hidden truncate text-xs text-muted sm:block">আমীর, মাধবদী শহর, বাংলাদেশ জামায়াতে ইসলামী</span>
           </span>
         </Link>
 
