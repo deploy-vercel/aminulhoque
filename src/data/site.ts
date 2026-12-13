@@ -13,7 +13,7 @@ export const site = {
     address: "মাধবদী পৌর এলাকা, মাধবদী, নরসিংদী",
     phone: "+৮৮০ ১৯৩৩-১৭৭৯১১",
     phoneHref: "tel:+8801933177911",
-    email: "info@example.com",
+    email: "info@aminulhoque.com",
     hours: "প্রতিদিন সকাল ৯টা – রাত ৮টা",
   },
   developer: {
