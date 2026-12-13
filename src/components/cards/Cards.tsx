@@ -13,7 +13,7 @@ export function NewsCard({ item }: { item: NewsItem }) {
         <Image src={item.image} alt="" fill sizes="(min-width:1024px) 33vw, (min-width:640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
       </Link>
       <div className="flex flex-1 flex-col p-5">
-        <div className="mb-3 flex items-center gap-3 text-sm">
+        <div className="mb-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
           <span className="rounded-full bg-brand-50 px-3 py-0.5 font-semibold text-brand-700">{item.category}</span>
           <time dateTime={item.date} className="text-muted">{formatBnDate(item.date)}</time>
         </div>
@@ -41,9 +41,9 @@ export function EventCard({ item }: { item: EventItem }) {
       <div className="flex-1 p-5">
         <h3 className="text-lg font-bold text-brand-900">{item.title}</h3>
         <ul className="mt-3 space-y-1.5 text-sm text-muted">
-          <li className="flex items-center gap-2"><CalendarIcon width={18} height={18} /><time dateTime={item.date}>{formatBnDate(item.date)}</time></li>
-          <li className="flex items-center gap-2"><ClockIcon width={18} height={18} />{item.time}</li>
-          <li className="flex items-center gap-2"><PinIcon width={18} height={18} />{item.location}</li>
+          <li className="flex items-start gap-2"><CalendarIcon width={18} height={18} className="mt-1 shrink-0" /><time dateTime={item.date}>{formatBnDate(item.date)}</time></li>
+          <li className="flex items-start gap-2"><ClockIcon width={18} height={18} className="mt-1 shrink-0" />{item.time}</li>
+          <li className="flex items-start gap-2"><PinIcon width={18} height={18} className="mt-1 shrink-0" />{item.location}</li>
         </ul>
         <p className="mt-3 text-muted">{item.description}</p>
       </div>

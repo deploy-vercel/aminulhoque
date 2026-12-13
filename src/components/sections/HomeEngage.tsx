@@ -12,7 +12,7 @@ export function Testimonials() {
     <section className="bg-white py-16 sm:py-20">
       <Container>
         <SectionHeading eyebrow="মতামত" title="জনগণ যা বলছেন" />
-        <div className="grid gap-6 md:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           {testimonials.map((t) => (
             <figure key={t.name} className="rounded-2xl border border-brand-100 bg-brand-50/50 p-6">
               <div className="flex gap-0.5 text-gold-500" role="img" aria-label={`${t.rating} তারা`}>
@@ -81,7 +81,7 @@ export function FacebookSection() {
             <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-[#25d366]">
               <WhatsAppIcon width={28} height={28} />
             </span>
-            <span>
+            <span className="min-w-0">
               <span className="block font-display text-lg font-bold">হোয়াটসঅ্যাপ</span>
               <span className="block text-sm text-brand-200">{site.whatsapp.number}</span>
             </span>
@@ -93,7 +93,7 @@ export function FacebookSection() {
             <span className="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-gold-500 text-brand-950">
               <PhoneIcon width={26} height={26} />
             </span>
-            <span>
+            <span className="min-w-0">
               <span className="block font-display text-lg font-bold">সরাসরি কল করুন</span>
               <span className="block text-sm text-brand-200">{site.contact.phone}</span>
             </span>
@@ -116,7 +116,7 @@ export function ContactInfoList() {
   return (
     <ul className="space-y-4">
       {info.map(({ icon: Icon, label, value, href, external }) => (
-        <li key={label} className="flex items-start gap-4 rounded-2xl bg-white p-5 shadow-sm">
+        <li key={label} className="flex items-start gap-3 rounded-2xl bg-white p-4 shadow-sm sm:gap-4 sm:p-5">
           <span className="grid h-12 w-12 shrink-0 place-items-center rounded-full bg-brand-100 text-brand-700">
             <Icon />
           </span>

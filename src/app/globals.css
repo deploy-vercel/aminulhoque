@@ -30,6 +30,52 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 5rem;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/*
+ * Fluid root font size. Tailwind sizes (text, spacing, max-w-7xl container, etc.)
+ * are all rem-based, so scaling the root scales the entire layout:
+ *  - very small / foldable phones shrink slightly so nothing overflows
+ *  - Full HD, 2K, 4K and TV screens scale up so the site doesn't look tiny
+ * (Tailwind breakpoints use the browser's default rem, so they are unaffected.)
+ */
+@media (max-width: 359px) {
+  html {
+    font-size: 93.75%; /* 15px */
+  }
+}
+
+@media (max-width: 299px) {
+  html {
+    font-size: 87.5%; /* 14px */
+  }
+}
+
+@media (min-width: 1920px) {
+  html {
+    font-size: 112.5%; /* 18px - Full HD / large desktop */
+  }
+}
+
+@media (min-width: 2560px) {
+  html {
+    font-size: 137.5%; /* 22px - 2K / QHD / ultrawide */
+  }
+}
+
+@media (min-width: 3200px) {
+  html {
+    font-size: 175%; /* 28px - 4K TV */
+  }
+}
+
+@media (min-width: 5000px) {
+  html {
+    font-size: 275%; /* 44px - 5K / 8K */
+  }
 }
 
 body {
@@ -38,6 +84,33 @@ body {
   font-family: var(--font-sans);
   line-height: 1.75;
   text-rendering: optimizeLegibility;
+  min-width: 17.5rem;
+  overflow-x: clip;
+  overflow-wrap: break-word;
+}
+
+img,
+svg,
+video,
+canvas {
+  max-width: 100%;
+}
+
+/* Comfortable touch targets on touch devices */
+@media (pointer: coarse) {
+  a,
+  button,
+  [role="button"],
+  summary {
+    touch-action: manipulation;
+  }
+}
+
+/* Landscape phones: keep the sticky header from eating the screen */
+@media (max-height: 480px) and (orientation: landscape) {
+  html {
+    scroll-padding-top: 4rem;
+  }
 }
 
 h1,

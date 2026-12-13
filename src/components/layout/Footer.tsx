@@ -12,7 +12,7 @@ export async function Footer() {
   const year = await getBnYear();
   return (
     <footer className="mt-auto bg-brand-950 text-brand-100">
-      <Container className="grid gap-10 py-14 md:grid-cols-2 lg:grid-cols-4">
+      <Container className="grid gap-8 py-10 sm:gap-10 sm:py-14 md:grid-cols-2 lg:grid-cols-4">
         <div>
           <p className="font-display text-xl font-bold text-white">{site.name}</p>
           <p className="mt-1 text-sm font-semibold text-gold-300">{site.candidacy}</p>
@@ -63,7 +63,7 @@ export async function Footer() {
       </Container>
 
       <Container className="border-t border-white/10 py-6">
-        <ul className="mb-4 flex flex-col gap-2 text-sm text-brand-200 sm:flex-row sm:flex-wrap sm:gap-x-8">
+        <ul className="mb-4 flex flex-col gap-2 break-words text-sm text-brand-200 sm:flex-row sm:flex-wrap sm:gap-x-8 [&_svg]:shrink-0 [&>li]:min-w-0">
           <li className="flex items-center gap-2"><PinIcon width={18} height={18} />{site.contact.address}</li>
           <li className="flex items-center gap-2"><PhoneIcon width={18} height={18} /><a href={site.contact.phoneHref} className="hover:text-white">{site.contact.phone}</a></li>
           <li className="flex items-center gap-2"><WhatsAppIcon width={18} height={18} /><a href={site.whatsapp.url} target="_blank" rel="noopener noreferrer" className="hover:text-white">হোয়াটসঅ্যাপ: {site.whatsapp.number}</a></li>

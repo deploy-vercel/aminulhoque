@@ -36,7 +36,7 @@ export function Header() {
         scrolled ? "border-brand-100 bg-white/95 shadow-sm backdrop-blur" : "border-transparent bg-white"
       }`}
     >
-      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-4 px-4 sm:px-6 lg:h-20 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-7xl items-center justify-between gap-2 px-4 pl-[max(1rem,env(safe-area-inset-left))] pr-[max(1rem,env(safe-area-inset-right))] min-[24rem]:gap-4 sm:px-6 lg:h-20 lg:px-8">
         <Link href="/" className="flex min-w-0 items-center gap-3" onClick={() => setOpen(false)}>
           {/* <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-brand-700 font-display text-lg font-bold text-gold-300">
             আ
@@ -81,9 +81,9 @@ export function Header() {
       <div
         id="mobile-menu"
         hidden={!open}
-        className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto bg-white xl:hidden"
+        className="fixed inset-x-0 bottom-0 top-16 overflow-y-auto overscroll-contain bg-white lg:top-20 xl:hidden"
       >
-        <nav aria-label="মোবাইল মেনু" className="mx-auto max-w-7xl px-4 py-4 sm:px-6">
+        <nav aria-label="মোবাইল মেনু" className="mx-auto max-w-3xl px-4 py-4 pb-[max(1rem,env(safe-area-inset-bottom))] sm:px-6">
           <ul className="space-y-1">
             {navItems.map((item) => (
               <li key={item.href}>
@@ -100,7 +100,7 @@ export function Header() {
               </li>
             ))}
           </ul>
-          <div className="mt-6 grid grid-cols-3 gap-2 text-sm font-semibold">
+          <div className="mt-6 grid grid-cols-1 gap-2 text-sm font-semibold min-[24rem]:grid-cols-3">
             <a href={site.contact.phoneHref} className="flex flex-col items-center gap-1 rounded-xl bg-brand-50 p-3 text-brand-800">
               <PhoneIcon width={22} height={22} />
               কল করুন

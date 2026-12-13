@@ -50,7 +50,7 @@ export function PhotoGallery({ items }: { items: GalleryItem[] }) {
 
   return (
     <>
-      <ul className="columns-1 gap-4 sm:columns-2 lg:columns-3 [&>li]:mb-4">
+      <ul className="columns-1 gap-4 sm:columns-2 lg:columns-3 2xl:columns-4 [&>li]:mb-4">
         {items.map((item, i) => (
           <li key={item.src} className="break-inside-avoid">
             <button
@@ -81,7 +81,7 @@ export function PhotoGallery({ items }: { items: GalleryItem[] }) {
           role="dialog"
           aria-modal="true"
           aria-label="ছবির লাইটবক্স"
-          className="fixed inset-0 z-50 flex flex-col bg-black/90 backdrop-blur-sm"
+          className="fixed inset-0 z-50 flex h-dvh flex-col bg-black/90 backdrop-blur-sm"
           onClick={close}
           onTouchStart={(e) => (touchX.current = e.touches[0].clientX)}
           onTouchEnd={(e) => {

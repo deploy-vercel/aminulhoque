@@ -17,8 +17,8 @@ export function PageHero({ title, description, crumb }: { title: string; descrip
             {crumb ?? title}
           </span>
         </nav>
-        <h1 className="text-3xl font-bold sm:text-4xl lg:text-5xl">{title}</h1>
-        {description && <p className="mt-4 max-w-2xl text-lg text-brand-100">{description}</p>}
+        <h1 className="text-2xl font-bold min-[24rem]:text-3xl sm:text-4xl lg:text-5xl">{title}</h1>
+        {description && <p className="mt-4 max-w-2xl text-base text-brand-100 sm:text-lg">{description}</p>}
       </Container>
     </section>
   );

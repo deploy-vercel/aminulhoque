@@ -27,7 +27,7 @@ export function ProfileSection({ withLink = true }: { withLink?: boolean }) {
                 <span className="mt-1 grid h-6 w-6 shrink-0 place-items-center rounded-full bg-brand-100 text-brand-700">
                   <CheckIcon width={14} height={14} />
                 </span>
-                <span className="text-lg text-ink">{line}</span>
+                <span className="text-base text-ink sm:text-lg">{line}</span>
               </li>
             ))}
           </ul>

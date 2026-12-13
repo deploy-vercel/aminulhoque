@@ -21,11 +21,11 @@ export async function NewsArticle({ params }: { params: Promise<{ slug: string }
           <div className="relative aspect-[16/10] overflow-hidden rounded-2xl shadow-lg">
             <Image src={item.image} alt="" fill priority sizes="(min-width:768px) 768px, 100vw" className="object-cover" />
           </div>
-          <div className="mt-6 flex items-center gap-3 text-sm">
+          <div className="mt-6 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm">
             <span className="rounded-full bg-brand-50 px-3 py-0.5 font-semibold text-brand-700">{item.category}</span>
             <time dateTime={item.date} className="text-muted">{formatBnDate(item.date)}</time>
           </div>
-          <div className="mt-6 space-y-5 text-lg text-ink">
+          <div className="mt-6 space-y-5 text-base text-ink sm:text-lg">
             {item.body.map((p, i) => <p key={i}>{p}</p>)}
           </div>
           <Link href="/news" className="mt-10 inline-block font-semibold text-brand-700 hover:text-brand-900">← সব সংবাদ</Link>
